@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css"> 
+  <title>Plan Your Visit - Wisconsin Lighthouse Trail</title>
+</head>
+<body class="body">
+  <div class="container">
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header>
+    <p>Wisconsin Lighthouse Trail</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="trail-stops.html">Trail Stops</a></li>
+        <li><a href="plan-your-visit.html" aria-current="page">Plan Your Visit</a></li>
+        <li><a href="haunted-history.html">Haunted History</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="intro">
+      <h1>Plan Your Visit</h1>
+      <p>Tell us about the trip you'd like to have and we will give you a suggested plan based on your interests!</p>
+    </section>
+    <section id="plan-form">
+      <h2>Trip Planning Form</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="full-name">Full Name</label><br>
+          <input type="text" id="full-name" name="full-name" placeholder="Jane Doe" required>
+        </div>
+        <div>
+          <label for="email">Email Address</label><br>
+          <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+        </div>
+        <div>
+          <label for="visit-date">Date You Plan to Visit</label><br>
+          <input type="date" id="visit-date" name="visit-date" required>
+        </div>
+        <div>
+          <label for="group-size">Number in Your Group</label><br>
+          <input type="number" id="group-size" name="group-size" min="1" max="20" value="2">
+        </div>
+        <fieldset>
+          <legend>Time Duration</legend>
+          <input type="radio" id="time-half" name="trip-length" value="half-day" required>
+          <label for="time-half">Half Day</label><br>
+          <input type="radio" id="time-full" name="trip-length" value="full-day">
+          <label for="time-full">Full Day</label><br>
+          <input type="radio" id="time-weekend" name="trip-length" value="weekend">
+          <label for="time-weekend">Full Weekend</label>
+        </fieldset>
+        <div>
+          <label for="region">Region</label><br>
+          <select id="region" name="region">
+              <option value="green-bay">Green Bay</option>
+              <option value="door-county">Door County</option>
+          </select>
+        </div>
+        <fieldset>
+          <legend>What Are You Most Interested In?</legend>
+          <input type="checkbox" id="interest-museum" name="interests" value="museum">
+          <label for="interest-museum">Museums</label><br>
+          <input type="checkbox" id="interest-haunted" name="interests" value="haunted">
+          <label for="interest-haunted">Haunted Locations</label><br>
+          <input type="checkbox" id="interest-tours" name="interests" value="tours">
+          <label for="interest-tours">Guided Tours</label>
+        </fieldset>
+        <div>
+          <label for="notes">Anything Else We Should Know?</label><br>
+          <textarea id="notes" name="notes" rows="4" placeholder="Please put any comments here."></textarea>
+        </div>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Wisconsin Lighthouse Trail. For educational use. Questions? Contact us at info@example.com.</p>
+  </footer>
+</div>
+</body>
+</html>
