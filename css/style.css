@@ -5,7 +5,7 @@
 /* ===== GLOBAL / BASE ===== */
 .body {background-color:var(--color-bg); font-size: 1rem;}
 /* ===== SKIP NAVIGATION ===== */
-.skip-link {position: absolute; top: -100%; left: 0; z-index: 999; padding: 0.75rem 1.5rem; background-color: var(--color-bg); color: var(--color-links); text-decoration: none;}
+.skip-link {position: absolute; top: -100%; left: 0; z-index: 999; padding: 0.75rem 1.5rem; background-color: var(--color-navbg); color: var(--color-links); text-decoration: none;}
 .skip-link:focus-visible {top: 0; outline-color: var(--color-focus);}
 /* ===== LINKS & FOCUS ===== */
 a {color:var(--color-links);}
