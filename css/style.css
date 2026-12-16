@@ -1,7 +1,7 @@
 /* ===== BOX-SIXING RESET ===== */
 * {box-sizing: border-box;}
 /* ===== CSS CUSTOM PROPERTIES ===== */
-:root {--color-primary: #660c0c; --color-secondary: #b82b0b; --color-text: #232a3d; --color-links: ; --color-focus: ; --color-borders: ; --color-bg: #faebd7; --color-navbg: #030b54; --color-navtext: #ffffff; --font-heading: "Jim Nightshade", Helvetica, serif; --font-secondary: "Castoro Titling", "Times New Roman", serif; --font-body: Galdeano, Arial, sans-serif;}
+:root {--color-primary: #660c0c; --color-secondary: #b82b0b; --color-text: #232a3d; --color-links: #097394; --color-focus: #229bbf; --color-borders: #b82b0b; --color-bg: #faebd7; --color-navbg: #030b54; --color-navtext: #ffffff; --font-heading: "Jim Nightshade", Helvetica, serif; --font-secondary: "Castoro Titling", "Times New Roman", serif; --font-body: Galdeano, Arial, sans-serif;}
 /* ===== GLOBAL / BASE ===== */
 .body {background-color:var(--color-bg); font-size: 1rem;}
 /* ===== SKIP NAVIGATION ===== */
@@ -16,7 +16,7 @@ a:hover, a:focus-visible {color:var(--color-focus);}
 h1 {color: var(--color-primary); font-size: 2.5rem; text-align: center; font-family: var(--font-heading); line-height: 1.15;}
 h2 {color: var(--color-secondary); font-size: 1.8rem; font-family: var(--font-secondary); line-height: 1.3;}
 h3 {color: var(--color-secondary); font-size: 1.3rem; font-style: italic; font-family: var(--font-secondary); line-height: 1.3;}
-p, ol, ul, caption, form {color: var(--color-text); font-size: 1rem; line-height: 1.6; font-family: var(--font-body);}
+p, ol, ul, caption, form, th, td, figcaption {color: var(--color-text); font-size: 1rem; line-height: 1.6; font-family: var(--font-body);}
 small {font-size: 0.875rem; color: var(--color-text); font-family: var(--font-body);}
 /* ===== LAYOUT ===== */
 .container {max-width: 1100px; margin: 0 auto; padding: 0 1.5rem;}
