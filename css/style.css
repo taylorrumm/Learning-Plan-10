@@ -28,7 +28,7 @@ nav [aria-current='page'] {border-bottom: 3px solid var(--color-focus);}
 /* ===== HEADER ===== */
 header p {color: var(--color-text); font-size: 1rem; line-height: 1.6; font-weight: bold;}
 /* ===== TABLES & FORMS ===== */
-#stops-table table {border-collapse: collapse; width: 100%; overflow-x: auto;}
+#stops-table table {display: block; border-collapse: collapse; width: 100%; overflow-x: auto;}
 #stops-table caption {text-align: center; font-weight: bold; padding-bottom: 0.5rem;}
 #stops-table th, td {border: 1px solid var(--color-borders); text-align: left;}
 #plan-form {border: 2px solid var(--color-borders); border-radius: 8px; padding: 1.5rem;}
