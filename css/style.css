@@ -1,7 +1,7 @@
 /* ===== BOX-SIXING RESET ===== */
 * {box-sizing: border-box;}
 /* ===== CSS CUSTOM PROPERTIES ===== */
-:root {--color-primary: #660c0c; --color-secondary: #b82b0b; --color-text: #232a3d; --color-links: #097394; --color-focus: #CA2F2F; --color-borders: #b82b0b; --color-bg: #faebd7; --color-navbg: #030b54; --font-heading: "Jim Nightshade", Helvetica, serif; --font-secondary: "Castoro Titling", "Times New Roman", serif; --font-body: Galdeano, Arial, sans-serif;}
+:root {--color-primary: #660c0c; --color-secondary: #b82b0b; --color-text: #232a3d; --color-links: #097394; --color-focus: #8C2121; --color-borders: #b82b0b; --color-bg: #faebd7; --color-navbg: #030b54; --font-heading: "Jim Nightshade", Helvetica, serif; --font-secondary: "Castoro Titling", "Times New Roman", serif; --font-body: Galdeano, Arial, sans-serif;}
 /* ===== GLOBAL / BASE ===== */
 .body {background-color:var(--color-bg); font-size: 1rem;}
 /* ===== SKIP NAVIGATION ===== */
@@ -23,7 +23,7 @@ small {font-size: 0.875rem; color: var(--color-text); font-family: var(--font-bo
 /* ===== NAVIGATION ===== */
 nav ul {background-color: var(--color-navbg); color: #ffffff; list-style: none; margin: 0; padding: 1rem; gap: 1rem; display: flex; flex-direction: row;}
 nav a {display: block; padding: 0.75rem 1.25rem; color: #ffffff; text-decoration: none; font-weight: 500;}
-nav a:hover, nav a:focus-visible {background-color: #2438ed; color: var(--color-focus);}
+nav a:hover, nav a:focus-visible {background-color: #AEB5F9; color: var(--color-focus);}
 nav [aria-current='page'] {border-bottom: 3px solid var(--color-focus);}
 /* ===== HEADER ===== */
 header p {color: var(--color-text); font-size: 1rem; line-height: 1.6; font-weight: bold;}
