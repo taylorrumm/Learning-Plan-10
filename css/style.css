@@ -1,11 +1,11 @@
 /* ===== BOX-SIXING RESET ===== */
 * {box-sizing: border-box;}
 /* ===== CSS CUSTOM PROPERTIES ===== */
-:root {--color-primary: #660c0c; --color-secondary: #b82b0b; --color-text: #232a3d; --color-links: #097394; --color-focus: #50006b; --color-borders: #b82b0b; --color-bg: #faebd7; --color-navbg: #030b54; --font-heading: "Jim Nightshade", Helvetica, serif; --font-secondary: "Castoro Titling", "Times New Roman", serif; --font-body: Galdeano, Arial, sans-serif;}
+:root {--color-primary: #660c0c; --color-secondary: #b82b0b; --color-text: #232a3d; --color-links: #097394; --color-focus: #CA2F2F; --color-borders: #b82b0b; --color-bg: #faebd7; --color-navbg: #030b54; --font-heading: "Jim Nightshade", Helvetica, serif; --font-secondary: "Castoro Titling", "Times New Roman", serif; --font-body: Galdeano, Arial, sans-serif;}
 /* ===== GLOBAL / BASE ===== */
 .body {background-color:var(--color-bg); font-size: 1rem;}
 /* ===== SKIP NAVIGATION ===== */
-.skip-link {position: absolute; top: -100%; left: 0; z-index: 999; padding: 0.75rem 1.5rem; background-color: var(--color-navbg); color: var(--color-links); text-decoration: none;}
+.skip-link {position: absolute; top: -100%; left: 0; z-index: 999; padding: 0.75rem 1.5rem; background-color: var(--color-bg); color: var(--color-links); text-decoration: none;}
 .skip-link:focus-visible {top: 0; outline-color: var(--color-focus);}
 /* ===== LINKS & FOCUS ===== */
 a {color:var(--color-links);}
